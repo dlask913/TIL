@@ -670,3 +670,6 @@
 
 **2026-08-27** <br>
 [(aws) Data Protection - S3 Lifecycle, RDS Security](https://github.com/dlask913/TIL/blob/main/scs/5-data-protection-s3-rds.md)
+
+**2026-10-17** <br>
+[(redis) Redis 입문 및 기본 자료구조](https://github.com/dlask913/TIL/blob/main/redis/hong-redis-basics.md)
