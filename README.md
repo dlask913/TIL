@@ -673,3 +673,6 @@
 
 **2026-10-17** <br>
 [(redis) Redis 입문 및 기본 자료구조](https://github.com/dlask913/TIL/blob/main/redis/hong-redis-basics.md)
+
+**2026-11-28** <br>
+[(terraform) Terraform 모듈 구조 및 변수 전달 방식 정리](https://github.com/dlask913/TIL/blob/main/terraform/terraform-module-variables.md)
