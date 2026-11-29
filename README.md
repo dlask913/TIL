@@ -676,3 +676,6 @@
 
 **2026-11-28** <br>
 [(terraform) Terraform 모듈 구조 및 변수 전달 방식 정리](https://github.com/dlask913/TIL/blob/main/terraform/terraform-module-variables.md)
+
+**2026-11-28** <br>
+[(devops) DevOps 컨테이너의 동작 원리와 Dockerfile 작성법, 이미지 빌드 및 보안](https://github.com/dlask913/TIL/blob/main/devops/devops-container-basics-image-build-and-security.md)
