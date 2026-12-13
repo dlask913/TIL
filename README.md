@@ -682,3 +682,6 @@
 
 **2026-12-12** <br>
 [(spring) JDK 버전 관리 및 API 테스트 도구 활용](https://github.com/dlask913/TIL/blob/main/spring/clean-spring-development-setup-and-tools.md)
+
+**2026-12-13** <br>
+[(spring) DDD, 도메인 모델링](https://github.com/dlask913/TIL/blob/main/spring/clean-spring-ddd-domain-modeling.md)
