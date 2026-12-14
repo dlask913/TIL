@@ -685,3 +685,6 @@
 
 **2026-12-13** <br>
 [(spring) DDD, 도메인 모델링](https://github.com/dlask913/TIL/blob/main/spring/clean-spring-ddd-domain-modeling.md)
+
+**2026-12-14** <br>
+[(spring) 도메인 모델 개발하기](https://github.com/dlask913/TIL/blob/main/spring/clean-spring-domain-model-implementation.md)
