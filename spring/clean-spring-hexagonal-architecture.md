@@ -10,7 +10,7 @@
 - 한 계층의 변경이 다른 계층에 주는 영향을 최소화한다
 
 ### 3계층 아키텍처
-![3계층 아키텍처](images/clean-spring-layered-architecture.png)
+![3계층 아키텍처](images/clean-spring-layered-architecture.svg)
 
 - 요청 → Presentation → Domain → Infrastructure
 
@@ -29,7 +29,7 @@
 <br>
 
 ## 헥사고날 아키텍처(Hexagonal Architecture)
-![헥사고날 아키텍처](images/clean-spring-hexagonal-architecture.png)
+![헥사고날 아키텍처](images/clean-spring-hexagonal-architecture.svg)
 
 - 2005년 앨리스터 코번(Alistair Cockburn)이 제안한 아키텍처
 - 위에서 아래로 흐르는 비대칭 구조의 계층형과 달리, 애플리케이션의 내부와 외부로 구분하는 대칭형(symmetric) 구조
@@ -57,8 +57,10 @@
 - **도메인 집중**: 기술 요소가 분리되어 도메인 설계에 집중할 수 있다 → 스프링이 추구하는 방향과 비슷하다
 - **독립적인 개발**: 컴포넌트를 각각 개발하고 연결하는 방식으로 큰 시스템을 분리할 수 있다
 
+<br>
+
 ### 포트 
-![포트](images/clean-spring-hexagonal-port.png)
+![포트](images/clean-spring-hexagonal-port.svg)
 
 - 애플리케이션은 포트를 통해 외부 액터와 소통한다
 - 포트는 단순한 데이터 통로가 아니라, 명확한 의도(intention)를 가진 대화의 단위이다 (ex> 회원을 등록한다, 이메일을 발송한다)
@@ -91,8 +93,10 @@ public class MemberService implements MemberRegister {
 2. Required Interface (Socket): 애플리케이션이 "필요로 하는" 기능
  - 애플리케이션이 호출하고 외부(어댑터)가 구현한다 (ex> EmailSender, MemberRepository)
 
+<br>
+
 ### 어댑터(Adapter)
-![어댑터](images/clean-spring-hexagonal-adapter.png)
+![어댑터](images/clean-spring-hexagonal-adapter.svg)
 
 - 액터가 애플리케이션의 포트에 직접 연결할 수 없을 때, 인터페이스를 변환하기 위해 어댑터를 사용한다
 - 기능 제공 인터페이스(Provided Interface) 쪽: 어댑터가 포트를 **호출**한다
@@ -109,7 +113,7 @@ public class MemberService implements MemberRegister {
 - 스파게티 코드, 트랜잭션 스크립트, 도메인 모델 패턴 모두 가능하다 
 - 내부를 도메인 계층(Entities, Use Cases)까지 나누도록 제시하는 것은 클린 아키텍처이다
 
-![헥사고날 아키텍처와 클린 아키텍처 비교](images/clean-spring-hexagonal-vs-clean-architecture.png)
+![헥사고날 아키텍처와 클린 아키텍처 비교](images/clean-spring-hexagonal-vs-clean-architecture.svg)
 
 #### (오해) 헥사고날 아키텍처 패키지 구조를 따라야 한다
 - 헥사고날 아키텍처가 요구하는 패키지 구조는 없다
@@ -132,7 +136,7 @@ public class MemberService implements MemberRegister {
 <br>
 
 ## 헥사고날과 도메인 모델 패턴을 적용한 대칭형 계층 구조
-![대칭형 계층 구조](images/clean-spring-explicit-architecture.png)
+![대칭형 계층 구조](images/clean-spring-explicit-architecture.svg)
 
 > 참고: [Explicit Architecture 원본 글과 그림 (Herberto Graça)](https://herbertograca.com/2017/11/16/explicit-architecture-01-ddd-hexagonal-onion-clean-cqrs-how-i-put-it-all-together/)
 
@@ -140,6 +144,8 @@ public class MemberService implements MemberRegister {
 - 도메인 계층: 핵심 업무 규칙을 담은 엔티티와 값 객체. 바깥 계층에 의존하지 않는다
 - 애플리케이션 계층: 포트를 정의하고 도메인 객체를 사용해 작업의 흐름을 조정한다
 - 어댑터 계층: 외부 기술과 포트 사이를 변환하고 연결한다
+
+<br>
 
 ## 참고 
 [인프런 - 토비의 클린 스프링 - 도메인 모델 패턴과 헥사고날 아키텍처 Part 1](https://inf.run/P9uDG) <br>

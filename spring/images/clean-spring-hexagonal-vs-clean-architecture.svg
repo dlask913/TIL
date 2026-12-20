@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="347" viewBox="0 0 1000 510"><style>svg{font-family:'Malgun Gothic','Segoe UI',sans-serif;font-size:13px}text{text-anchor:middle;fill:#222}.h{font-weight:bold;font-size:17px}.b{font-weight:bold;font-size:14px}.s{font-size:12px;fill:#555}</style><rect width="1000" height="510" fill="#fff"/><defs><marker id="a" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#333"/></marker></defs>
+<text class="h" x="250" y="36">헥사고날 아키텍처</text><text class="h" x="750" y="36">클린 아키텍처</text>
+<line x1="500" y1="20" x2="500" y2="490" stroke="#ddd"/>
+<polygon points="145,80 355,80 460,250 355,420 145,420 40,250" fill="#fff2cc" stroke="#d6b656" stroke-width="1.5"/>
+<polygon points="180,137 320,137 390,250 320,363 180,363 110,250" fill="#dae8fc" stroke="#6c8ebf" stroke-width="3"/>
+<text class="b" x="250" y="114">어댑터</text>
+<text class="s" x="250" y="398">굵은 경계선 = 포트</text>
+<text class="b" x="250" y="222">애플리케이션</text>
+<rect x="160" y="240" width="180" height="62" rx="6" fill="#fff" stroke="#6c8ebf" stroke-dasharray="5,4"/>
+<text x="250" y="267">내부 구조는</text><text x="250" y="287">정해져 있지 않음</text>
+<circle cx="750" cy="250" r="185" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1.5"/>
+<circle cx="750" cy="250" r="145" fill="#d5e8d4" stroke="#82b366" stroke-width="1.5"/>
+<circle cx="750" cy="250" r="103" fill="#f8cecc" stroke="#b85450" stroke-width="1.5"/>
+<circle cx="750" cy="250" r="58" fill="#fff2cc" stroke="#d6b656" stroke-width="1.5"/>
+<text x="750" y="90">Frameworks &amp; Drivers</text>
+<text x="750" y="131">Interface Adapters</text>
+<text class="b" x="750" y="175">Use Cases</text>
+<text class="b" x="750" y="248">Entities</text><text class="s" x="750" y="267">핵심 업무 규칙</text>
+<line x1="750" y1="430" x2="750" y2="311" stroke="#333" stroke-width="1.6" marker-end="url(#a)"/>
+<text class="s" x="785" y="376">의존 방향</text>
+<text x="250" y="475">안과 밖을 나누는 경계와 연결 방법만 정한다</text>
+<text x="750" y="475">안쪽의 계층까지 나누고, 의존은 안쪽으로만 향한다</text>
+</svg>
