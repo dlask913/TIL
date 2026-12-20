@@ -691,3 +691,6 @@
 
 **2026-12-15** <br>
 [(spring) 값 객체와 도메인 모델 패턴](https://github.com/dlask913/TIL/blob/main/spring/clean-spring-value-object-and-domain-model-pattern.md)
+
+**2026-12-20** <br>
+[(spring) 헥사고날 아키텍처](https://github.com/dlask913/TIL/blob/main/spring/clean-spring-hexagonal-architecture.md)
