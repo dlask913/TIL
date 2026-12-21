@@ -694,3 +694,6 @@
 
 **2026-12-20** <br>
 [(spring) 헥사고날 아키텍처](https://github.com/dlask913/TIL/blob/main/spring/clean-spring-hexagonal-architecture.md)
+
+**2026-12-21** <br>
+[(spring) 헥사고날 아키텍처 패키지 구조와 포트 설계](https://github.com/dlask913/TIL/blob/main/spring/clean-spring-package-structure-and-port-design.md)
