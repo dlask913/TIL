@@ -697,3 +697,6 @@
 
 **2026-12-21** <br>
 [(spring) 헥사고날 아키텍처 패키지 구조와 포트 설계](https://github.com/dlask913/TIL/blob/main/spring/clean-spring-package-structure-and-port-design.md)
+
+**2026-12-26** <br>
+[(spring) 도메인 모델 JPA 매핑하기](https://github.com/dlask913/TIL/blob/main/spring/clean-spring-domain-model-jpa-mapping.md)
