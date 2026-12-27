@@ -700,3 +700,6 @@
 
 **2026-12-26** <br>
 [(spring) 도메인 모델 JPA 매핑하기](https://github.com/dlask913/TIL/blob/main/spring/clean-spring-domain-model-jpa-mapping.md)
+
+**2026-12-27** <br>
+[(spring) 애플리케이션 서비스 구현과 테스트](https://github.com/dlask913/TIL/blob/main/spring/clean-spring-application-service-and-test.md)

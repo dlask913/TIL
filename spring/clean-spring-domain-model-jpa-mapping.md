@@ -13,6 +13,8 @@
 - DB 에서 primary key, 비즈니스적인 의미를 가진 자연 키보다는 인조 키(대리 키)를 사용한다 
   - ex> 일련번호(MySQL 의 Auto Increment 기능 사용), UUID 
 
+<br>
+
 ### 엔티티의 기본 생성자는 protected 로 둔다
 - JPA 엔티티에는 public 또는 protected 기본 생성자가 필요하다
 - JPA 가 조회 결과로 객체를 만들고 지연 로딩용 프록시가 엔티티를 상속하기 때문이다
@@ -27,6 +29,8 @@ public class Member {
     ...
 }
 ```
+
+<br>
 
 ### 값 객체 매핑하기 (@Embedded, @Embeddable)
 - 엔티티의 필드가 값 객체인 경우 `@Embedded` 와 `@Embeddable` 을 사용한다
@@ -48,6 +52,8 @@ public record Email(String address) { ... }
 - Hibernate 는 6.2 부터 record 를 지원했고, JPA 3.2 부터는 표준에도 포함되었다
 - 따라서 JPA 3.2 이상을 사용하는 Spring Boot 4 에서는 record 를 그대로 사용하면 된다
 - 단, `@Entity`는 record 로 만들 수 없다
+
+<br>
 
 ### Enum 매핑하기 (@Enumerated)
 - enum 타입의 필드는 `@Enumerated(EnumType.STRING)` 으로 매핑한다
