@@ -703,3 +703,6 @@
 
 **2026-12-27** <br>
 [(spring) 애플리케이션 서비스 구현과 테스트](https://github.com/dlask913/TIL/blob/main/spring/clean-spring-application-service-and-test.md)
+
+**2026-12-31** <br>
+[(spring) 데이터 검증 및 애플리케이션 기능 추가](https://github.com/dlask913/TIL/blob/main/spring/clean-spring-validation-and-application-features.md)
