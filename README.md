@@ -706,3 +706,6 @@
 
 **2026-12-31** <br>
 [(spring) 데이터 검증 및 애플리케이션 기능 추가](https://github.com/dlask913/TIL/blob/main/spring/clean-spring-validation-and-application-features.md)
+
+**2027-01-02** <br>
+[(spring) JPA 와 도메인 모델](https://github.com/dlask913/TIL/blob/main/spring/clean-spring-jpa-and-domain-model.md)
